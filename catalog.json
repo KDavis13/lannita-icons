@@ -1240,6 +1240,211 @@
     "minSize": 32
   },
   {
+    "name": "battle-horn",
+    "label": "Cuerno de batalla",
+    "category": "Música"
+  },
+  {
+    "name": "war-drum",
+    "label": "Tambor de guerra",
+    "category": "Música"
+  },
+  {
+    "name": "herald-trumpet",
+    "label": "Trompeta de heraldo",
+    "category": "Música"
+  },
+  {
+    "name": "lute",
+    "label": "Laúd",
+    "category": "Música"
+  },
+  {
+    "name": "harp",
+    "label": "Arpa",
+    "category": "Música"
+  },
+  {
+    "name": "flute",
+    "label": "Flauta",
+    "category": "Música"
+  },
+  {
+    "name": "lyre",
+    "label": "Lira",
+    "category": "Música"
+  },
+  {
+    "name": "tambourine",
+    "label": "Pandereta",
+    "category": "Música"
+  },
+  {
+    "name": "bagpipe",
+    "label": "Gaita",
+    "category": "Música"
+  },
+  {
+    "name": "song-scroll",
+    "label": "Balada",
+    "category": "Música"
+  },
+  {
+    "name": "alive",
+    "label": "Vivo",
+    "category": "Estados de personaje"
+  },
+  {
+    "name": "deceased",
+    "label": "Fallecido",
+    "category": "Estados de personaje"
+  },
+  {
+    "name": "wounded",
+    "label": "Herido",
+    "category": "Estados de personaje"
+  },
+  {
+    "name": "sick",
+    "label": "Enfermo",
+    "category": "Estados de personaje"
+  },
+  {
+    "name": "missing",
+    "label": "Desaparecido",
+    "category": "Estados de personaje"
+  },
+  {
+    "name": "imprisoned",
+    "label": "Encarcelado",
+    "category": "Estados de personaje"
+  },
+  {
+    "name": "exiled",
+    "label": "Exiliado",
+    "category": "Estados de personaje"
+  },
+  {
+    "name": "partly-cloudy",
+    "label": "Sol y nubes",
+    "category": "Clima y estaciones"
+  },
+  {
+    "name": "cloudy",
+    "label": "Nublado",
+    "category": "Clima y estaciones"
+  },
+  {
+    "name": "rain",
+    "label": "Lluvia",
+    "category": "Clima y estaciones"
+  },
+  {
+    "name": "snow",
+    "label": "Nieve",
+    "category": "Clima y estaciones"
+  },
+  {
+    "name": "storm",
+    "label": "Tormenta",
+    "category": "Clima y estaciones"
+  },
+  {
+    "name": "fog",
+    "label": "Niebla",
+    "category": "Clima y estaciones"
+  },
+  {
+    "name": "wind",
+    "label": "Viento",
+    "category": "Clima y estaciones"
+  },
+  {
+    "name": "spring",
+    "label": "Primavera",
+    "category": "Clima y estaciones"
+  },
+  {
+    "name": "summer",
+    "label": "Verano",
+    "category": "Clima y estaciones"
+  },
+  {
+    "name": "autumn",
+    "label": "Otoño",
+    "category": "Clima y estaciones"
+  },
+  {
+    "name": "winter",
+    "label": "Invierno",
+    "category": "Clima y estaciones"
+  },
+  {
+    "name": "rune-stone",
+    "label": "Piedra rúnica",
+    "category": "Magia y arcano"
+  },
+  {
+    "name": "rune-fehu",
+    "label": "Runa Fehu",
+    "category": "Magia y arcano"
+  },
+  {
+    "name": "rune-thurisaz",
+    "label": "Runa Thurisaz",
+    "category": "Magia y arcano"
+  },
+  {
+    "name": "rune-sowilo",
+    "label": "Runa Sowilo",
+    "category": "Magia y arcano"
+  },
+  {
+    "name": "rune-othala",
+    "label": "Runa Othala",
+    "category": "Magia y arcano"
+  },
+  {
+    "name": "grimoire",
+    "label": "Grimorio",
+    "category": "Magia y arcano"
+  },
+  {
+    "name": "orb",
+    "label": "Orbe",
+    "category": "Magia y arcano"
+  },
+  {
+    "name": "magic-staff",
+    "label": "Báculo",
+    "category": "Magia y arcano"
+  },
+  {
+    "name": "cauldron",
+    "label": "Caldero",
+    "category": "Magia y arcano"
+  },
+  {
+    "name": "arcane-eye",
+    "label": "Ojo arcano",
+    "category": "Magia y arcano"
+  },
+  {
+    "name": "ornate-key",
+    "label": "Llave antigua",
+    "category": "Objetos antiguos"
+  },
+  {
+    "name": "key-ring",
+    "label": "Manojo de llaves",
+    "category": "Objetos antiguos"
+  },
+  {
+    "name": "antique-padlock",
+    "label": "Candado antiguo",
+    "category": "Objetos antiguos"
+  },
+  {
     "name": "braces",
     "label": "Llaves",
     "category": "Marca Lannita"
